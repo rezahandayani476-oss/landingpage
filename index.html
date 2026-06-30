@@ -1,0 +1,1000 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tobiee Collection – Gamis Premium Muslim Wear</title>
+  <meta name="description" content="Tobiee Collection – Gamis premium sulaman emas mewah. Elegan, nyaman, dan berkualitas tinggi untuk muslimah Indonesia."/>
+  <meta property="og:title" content="Tobiee Collection – Premium Muslim Wear"/>
+  <meta property="og:description" content="Gamis premium sulaman emas mewah. Gratis ongkir, COD tersedia."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+  <style>
+    /* ===== RESET & BASE ===== */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --gold: #c9a84c; --gold-l: #e4c06e; --gold-d: #9a7235;
+      --gold-g: linear-gradient(135deg, #c9a84c 0%, #e4c06e 45%, #c9a84c 70%, #9a7235 100%);
+      --bg: #0a0a0a; --bg2: #111; --bg3: #161616; --bg4: #1c1c1c;
+      --text: #f5f0e8; --text-m: #8a7d6b; --text-l: #d4c9b0;
+      --border: rgba(201,168,76,.12); --border-g: rgba(201,168,76,.35);
+      --shadow: 0 24px 64px rgba(0,0,0,.6);
+      --shadow-g: 0 8px 40px rgba(201,168,76,.25);
+      --r: 12px; --tr: .35s cubic-bezier(.4,0,.2,1);
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Montserrat', sans-serif; background: var(--bg); color: var(--text); overflow-x: hidden; line-height: 1.6; }
+    img { display: block; max-width: 100%; }
+    a { text-decoration: none; color: inherit; }
+    button { cursor: pointer; border: none; font-family: inherit; }
+
+    /* ===== UTILITIES ===== */
+    .container { max-width: 1140px; margin: 0 auto; padding: 0 24px; }
+    .btn-gold { display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 16px 40px; background: var(--gold-g); color: #000; font-size: 13px; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; border-radius: 5px; transition: all var(--tr); border: none; cursor: pointer; }
+    .btn-gold:hover { transform: translateY(-3px); box-shadow: var(--shadow-g); filter: brightness(1.1); }
+    .btn-outline { display: inline-flex; align-items: center; gap: 10px; padding: 14px 32px; border: 1.5px solid var(--border-g); color: var(--gold-l); font-size: 13px; font-weight: 600; letter-spacing: 1px; border-radius: 5px; transition: all var(--tr); }
+    .btn-outline:hover { background: rgba(201,168,76,.1); border-color: var(--gold); }
+    .sec-label { display: inline-block; font-size: 10px; letter-spacing: 4px; text-transform: uppercase; color: var(--gold); border: 1px solid var(--border-g); padding: 6px 20px; border-radius: 2px; margin-bottom: 18px; }
+    .sec-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(30px, 5vw, 56px); font-weight: 700; line-height: 1.1; }
+    .gold-text { background: var(--gold-g); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+    .divider { display: flex; align-items: center; justify-content: center; gap: 16px; margin: 20px 0; }
+    .divider::before, .divider::after { content: ''; width: 80px; height: 1px; background: var(--gold-g); }
+    .divider span { color: var(--gold); font-size: 16px; }
+    .fade-up { opacity: 0; transform: translateY(30px); transition: opacity .7s ease, transform .7s ease; }
+    .fade-up.vis { opacity: 1; transform: translateY(0); }
+
+    /* ===== NAVBAR ===== */
+    #navbar { position: fixed; top: 0; left: 0; right: 0; z-index: 100; transition: background var(--tr), backdrop-filter var(--tr); }
+    #navbar.scrolled { background: rgba(10,10,10,.92); backdrop-filter: blur(20px); border-bottom: 1px solid var(--border); }
+    .nav-inner { max-width: 1140px; margin: 0 auto; padding: 18px 24px; display: flex; align-items: center; justify-content: space-between; }
+    .nav-logo { display: flex; align-items: center; gap: 10px; }
+    .logo-circle { width: 42px; height: 42px; border-radius: 50%; border: 1px solid var(--border-g); display: flex; align-items: center; justify-content: center; font-family: 'Cormorant Garamond', serif; font-size: 18px; font-weight: 700; background: var(--gold-g); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; flex-shrink: 0; }
+    .logo-text { display: flex; flex-direction: column; line-height: 1; }
+    .logo-main { font-family: 'Cormorant Garamond', serif; font-size: 17px; font-weight: 700; letter-spacing: 3px; background: var(--gold-g); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+    .logo-sub { font-size: 7px; letter-spacing: 3px; color: var(--text-m); text-transform: uppercase; }
+    .nav-links { display: flex; align-items: center; gap: 32px; }
+    .nav-links a { font-size: 12px; font-weight: 500; letter-spacing: 1px; color: var(--text-l); transition: color var(--tr); }
+    .nav-links a:hover { color: var(--gold-l); }
+    .nav-cta { padding: 10px 24px; background: var(--gold-g); color: #000; font-size: 11px; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase; border-radius: 4px; transition: all var(--tr); }
+    .nav-cta:hover { transform: translateY(-2px); box-shadow: var(--shadow-g); }
+    .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; }
+    .hamburger span { width: 24px; height: 2px; background: var(--gold-l); border-radius: 2px; transition: all var(--tr); display: block; }
+
+    /* ===== HERO ===== */
+    .hero { position: relative; min-height: 100vh; display: flex; align-items: center; overflow: hidden; }
+    .hero-bg { position: absolute; inset: 0; }
+    .hero-bg img { width: 100%; height: 100%; object-fit: cover; animation: zoomOut 12s ease-out forwards; }
+    .hero-bg::after { content: ''; position: absolute; inset: 0; background: linear-gradient(135deg, rgba(0,0,0,.9) 0%, rgba(0,0,0,.65) 50%, rgba(0,0,0,.3) 100%); }
+    @keyframes zoomOut { from { transform: scale(1.1); } to { transform: scale(1); } }
+    .hero-content { position: relative; z-index: 5; padding: 120px 0 80px; max-width: 700px; }
+    .hero-badge { display: inline-flex; align-items: center; gap: 10px; font-size: 10px; letter-spacing: 4px; text-transform: uppercase; color: var(--gold); border: 1px solid var(--border-g); padding: 8px 22px; border-radius: 2px; margin-bottom: 32px; animation: fadeUp .8s ease .2s both; }
+    .hero-badge::before { content: '✦'; }
+    .hero-title { font-family: 'Cormorant Garamond', serif; line-height: .95; margin-bottom: 24px; animation: fadeUp .8s ease .4s both; }
+    .hero-title .t1 { display: block; font-size: clamp(64px, 12vw, 140px); font-weight: 700; background: var(--gold-g); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+    .hero-title .t2 { display: block; font-size: clamp(22px, 4vw, 48px); font-weight: 300; letter-spacing: 12px; color: var(--text); }
+    .hero-tagline { font-family: 'Cormorant Garamond', serif; font-size: clamp(16px, 2.5vw, 22px); font-style: italic; color: var(--gold-l); margin-bottom: 16px; animation: fadeUp .8s ease .6s both; }
+    .hero-desc { font-size: 15px; color: var(--text-l); line-height: 1.9; max-width: 540px; margin-bottom: 40px; animation: fadeUp .8s ease .7s both; }
+    .hero-btns { display: flex; gap: 16px; flex-wrap: wrap; animation: fadeUp .8s ease .8s both; }
+    .hero-stats { display: flex; gap: 40px; margin-top: 56px; padding-top: 40px; border-top: 1px solid var(--border); animation: fadeUp .8s ease .9s both; flex-wrap: wrap; }
+    .hstat { text-align: center; }
+    .hstat-num { font-family: 'Cormorant Garamond', serif; font-size: 36px; font-weight: 700; background: var(--gold-g); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; line-height: 1; }
+    .hstat-lbl { font-size: 10px; letter-spacing: 2px; color: var(--text-m); text-transform: uppercase; margin-top: 4px; }
+    .particles { position: absolute; inset: 0; pointer-events: none; z-index: 2; }
+    .p { position: absolute; width: 3px; height: 3px; background: var(--gold); border-radius: 50%; opacity: .35; animation: float var(--d, 8s) var(--dl, 0s) infinite ease-in-out; }
+    .p:nth-child(1){left:15%;top:25%;--d:9s}
+    .p:nth-child(2){left:80%;top:35%;--d:7s;--dl:2s}
+    .p:nth-child(3){left:60%;top:70%;--d:11s;--dl:1s}
+    .p:nth-child(4){left:30%;top:80%;--d:8s;--dl:3.5s}
+    .p:nth-child(5){left:90%;top:60%;--d:10s;--dl:.5s}
+    .p:nth-child(6){left:5%;top:55%;--d:9s;--dl:1.8s}
+    @keyframes float { 0%,100%{transform:translateY(0) scale(1)} 50%{transform:translateY(-28px) scale(1.5)} }
+    @keyframes fadeUp { from{opacity:0;transform:translateY(24px)} to{opacity:1;transform:translateY(0)} }
+    .scroll-ind { position: absolute; bottom: 36px; left: 50%; transform: translateX(-50%); z-index: 5; display: flex; flex-direction: column; align-items: center; gap: 8px; color: var(--text-m); font-size: 9px; letter-spacing: 3px; animation: bounce 2.5s infinite; }
+    .scroll-line { width: 1px; height: 50px; background: linear-gradient(to bottom, var(--gold), transparent); }
+    @keyframes bounce { 0%,100%{transform:translateX(-50%) translateY(0)} 50%{transform:translateX(-50%) translateY(10px)} }
+
+    /* ===== MARQUEE ===== */
+    .marquee { background: var(--gold-g); padding: 12px 0; overflow: hidden; }
+    .marquee-track { display: flex; gap: 48px; width: max-content; animation: marquee 25s linear infinite; }
+    .marquee-track span { font-size: 11px; letter-spacing: 3px; font-weight: 800; color: #000; white-space: nowrap; text-transform: uppercase; }
+    @keyframes marquee { 0%{transform:translateX(0)} 100%{transform:translateX(-50%)} }
+
+    /* ===== PRODUCT DESCRIPTION ===== */
+    .prod-desc-section { padding: 100px 0; }
+    .pd-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+    .pd-imgs { position: relative; }
+    .pd-main-img { border-radius: var(--r); overflow: hidden; border: 1px solid var(--border-g); aspect-ratio: 3/4; position: relative; }
+    .pd-main-img img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
+    .pd-main-img:hover img { transform: scale(1.04); }
+    .pd-badge-float { position: absolute; top: 20px; left: 20px; background: var(--gold-g); color: #000; font-size: 10px; font-weight: 800; letter-spacing: 2px; padding: 8px 16px; border-radius: 3px; z-index: 2; }
+    .pd-thumbs-row { display: flex; gap: 10px; margin-top: 12px; }
+    .pd-thumb { width: 70px; height: 85px; border-radius: 6px; overflow: hidden; border: 2px solid var(--border); cursor: pointer; transition: all var(--tr); flex-shrink: 0; }
+    .pd-thumb:hover, .pd-thumb.active { border-color: var(--gold); }
+    .pd-thumb img { width: 100%; height: 100%; object-fit: cover; }
+    .pd-float-badge { position: absolute; bottom: -20px; right: -20px; background: var(--bg3); border: 1px solid var(--border-g); border-radius: var(--r); padding: 20px 24px; text-align: center; z-index: 5; }
+    .pd-float-badge .rating { font-size: 28px; font-weight: 800; color: var(--gold); font-family: 'Cormorant Garamond', serif; }
+    .pd-float-badge .stars { color: var(--gold); font-size: 14px; }
+    .pd-float-badge .rev { font-size: 11px; color: var(--text-m); }
+    .pd-info { display: flex; flex-direction: column; gap: 24px; }
+    .pd-tag { font-size: 10px; letter-spacing: 3px; text-transform: uppercase; color: var(--gold); }
+    .pd-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(28px, 4vw, 44px); font-weight: 700; color: var(--text); line-height: 1.2; }
+    .pd-subtitle { font-family: 'Cormorant Garamond', serif; font-size: 18px; font-style: italic; color: var(--gold-l); }
+    .pd-desc-text { font-size: 14px; color: var(--text-l); line-height: 2; }
+    .pd-features { display: flex; flex-direction: column; gap: 14px; }
+    .pd-feat { display: flex; align-items: flex-start; gap: 14px; }
+    .pd-feat-icon { width: 38px; height: 38px; border-radius: 8px; background: rgba(201,168,76,.1); border: 1px solid var(--border-g); display: flex; align-items: center; justify-content: center; font-size: 16px; flex-shrink: 0; }
+    .pd-feat-info h4 { font-size: 13px; font-weight: 700; color: var(--text); margin-bottom: 2px; }
+    .pd-feat-info p { font-size: 12px; color: var(--text-m); line-height: 1.6; }
+    .pd-price-box { background: var(--bg3); border: 1px solid var(--border-g); border-radius: var(--r); padding: 20px 24px; }
+    .pd-price-lbl { font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: var(--text-m); margin-bottom: 8px; }
+    .pd-price-main { font-family: 'Cormorant Garamond', serif; font-size: 40px; font-weight: 700; background: var(--gold-g); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; line-height: 1; }
+    .pd-price-sub { font-size: 12px; color: var(--text-m); margin-top: 4px; }
+    .pd-price-old { font-size: 14px; text-decoration: line-through; color: var(--text-m); }
+    .pd-disc { font-size: 12px; font-weight: 700; color: #e74c3c; background: rgba(231,76,60,.1); padding: 3px 8px; border-radius: 3px; margin-left: 8px; }
+
+    /* ===== PRODUCT GALLERY ===== */
+    .gallery-section { padding: 80px 0; background: var(--bg2); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .gallery-header { text-align: center; margin-bottom: 48px; }
+    .gallery-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    .gallery-card { position: relative; overflow: hidden; border-radius: var(--r); border: 1px solid var(--border); cursor: pointer; group; }
+    .gallery-card .gc-img { aspect-ratio: 3/4; overflow: hidden; }
+    .gallery-card img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
+    .gallery-card:hover img { transform: scale(1.06); }
+    .gallery-card .gc-ov { position: absolute; inset: 0; background: rgba(0,0,0,.6); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; opacity: 0; transition: opacity var(--tr); }
+    .gallery-card:hover .gc-ov { opacity: 1; }
+    .gc-name { font-family: 'Cormorant Garamond', serif; font-size: 18px; font-weight: 600; color: var(--text); }
+    .gc-price { font-size: 15px; font-weight: 700; color: var(--gold); }
+    .gallery-card-featured { grid-column: span 2; grid-row: span 2; }
+    .gallery-card-featured .gc-img { aspect-ratio: auto; height: 100%; min-height: 400px; }
+
+    /* ===== VALUE / USP ===== */
+    .value-section { padding: 100px 0; }
+    .value-header { text-align: center; margin-bottom: 64px; }
+    .value-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .value-card { background: var(--bg3); border: 1px solid var(--border); border-radius: var(--r); padding: 40px 32px; text-align: center; position: relative; overflow: hidden; transition: all var(--tr); }
+    .value-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: var(--gold-g); opacity: 0; transition: opacity var(--tr); }
+    .value-card:hover { border-color: var(--border-g); transform: translateY(-6px); box-shadow: var(--shadow-g); }
+    .value-card:hover::before { opacity: 1; }
+    .vc-num { font-family: 'Cormorant Garamond', serif; font-size: 72px; font-weight: 700; background: var(--gold-g); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; line-height: 1; margin-bottom: 8px; opacity: .25; }
+    .vc-icon { font-size: 40px; margin-bottom: 20px; display: block; }
+    .vc-title { font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 700; color: var(--gold-l); margin-bottom: 12px; }
+    .vc-desc { font-size: 13px; color: var(--text-m); line-height: 1.9; }
+
+    /* ===== BENEFITS ===== */
+    .benefits-section { padding: 100px 0; background: var(--bg2); position: relative; overflow: hidden; }
+    .benefits-section::before { content: 'TOBIEE'; position: absolute; font-family: 'Cormorant Garamond', serif; font-size: 280px; font-weight: 700; color: rgba(201,168,76,.03); top: 50%; left: 50%; transform: translate(-50%,-50%); white-space: nowrap; pointer-events: none; }
+    .ben-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+    .ben-img { position: relative; border-radius: var(--r); overflow: hidden; }
+    .ben-img img { width: 100%; height: 500px; object-fit: cover; border-radius: var(--r); }
+    .ben-img-badge { position: absolute; bottom: 28px; left: 28px; background: rgba(10,10,10,.9); border: 1px solid var(--border-g); border-radius: 10px; padding: 16px 20px; backdrop-filter: blur(10px); }
+    .bib-label { font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: var(--gold); margin-bottom: 4px; }
+    .bib-text { font-size: 14px; font-weight: 600; color: var(--text); }
+    .ben-content h2 { margin-bottom: 14px; }
+    .ben-content .sub { font-size: 15px; color: var(--text-l); margin-bottom: 36px; line-height: 1.9; }
+    .ben-list { display: flex; flex-direction: column; gap: 20px; }
+    .ben-item { display: flex; align-items: flex-start; gap: 16px; padding: 20px; background: var(--bg4); border: 1px solid var(--border); border-radius: 10px; transition: all var(--tr); }
+    .ben-item:hover { border-color: var(--border-g); background: rgba(201,168,76,.05); }
+    .ben-icon { width: 48px; height: 48px; border-radius: 10px; background: var(--gold-g); display: flex; align-items: center; justify-content: center; font-size: 22px; flex-shrink: 0; }
+    .ben-info h4 { font-size: 15px; font-weight: 700; color: var(--text); margin-bottom: 4px; }
+    .ben-info p { font-size: 12px; color: var(--text-m); line-height: 1.7; }
+
+    /* ===== STORE / TEMPAT BELI ===== */
+    .store-section { padding: 100px 0; }
+    .store-header { text-align: center; margin-bottom: 60px; }
+    .store-main-card { background: var(--bg3); border: 1px solid var(--border-g); border-radius: 20px; padding: 56px; display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; position: relative; overflow: hidden; margin-bottom: 32px; }
+    .store-main-card::before { content: ''; position: absolute; top: -80px; right: -80px; width: 280px; height: 280px; background: radial-gradient(circle, rgba(201,168,76,.1) 0%, transparent 70%); }
+    .smc-badge { display: inline-flex; align-items: center; gap: 8px; font-size: 10px; letter-spacing: 3px; text-transform: uppercase; color: var(--gold); background: rgba(201,168,76,.1); border: 1px solid var(--border-g); padding: 7px 18px; border-radius: 3px; margin-bottom: 20px; }
+    .smc-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(28px, 4vw, 44px); font-weight: 700; color: var(--text); margin-bottom: 16px; line-height: 1.2; }
+    .smc-desc { font-size: 14px; color: var(--text-l); line-height: 1.9; margin-bottom: 32px; }
+    .smc-url { display: flex; align-items: center; gap: 12px; background: var(--bg4); border: 1px solid var(--border-g); border-radius: 8px; padding: 14px 20px; margin-bottom: 28px; }
+    .smc-url-icon { font-size: 20px; }
+    .smc-url-text { flex: 1; }
+    .smc-url-label { font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: var(--text-m); }
+    .smc-url-link { font-size: 16px; font-weight: 700; color: var(--gold-l); }
+    .smc-features { display: flex; flex-direction: column; gap: 12px; }
+    .smc-feat { display: flex; align-items: center; gap: 10px; font-size: 13px; color: var(--text-l); }
+    .smc-feat::before { content: '✦'; color: var(--gold); font-size: 10px; flex-shrink: 0; }
+    .smc-visual { position: relative; }
+    .smc-mockup { background: var(--bg4); border: 1px solid var(--border-g); border-radius: 16px; padding: 24px; }
+    .smm-bar { display: flex; align-items: center; gap: 8px; margin-bottom: 20px; }
+    .smm-dot { width: 10px; height: 10px; border-radius: 50%; }
+    .smm-url-bar { flex: 1; background: var(--bg); border: 1px solid var(--border); border-radius: 4px; padding: 6px 12px; font-size: 11px; color: var(--text-m); }
+    .smm-content { background: var(--bg); border-radius: 10px; overflow: hidden; }
+    .smm-header { background: var(--gold-g); padding: 12px 16px; display: flex; align-items: center; gap: 10px; }
+    .smm-header .smh-logo { font-family: 'Cormorant Garamond', serif; font-size: 18px; font-weight: 700; color: #000; }
+    .smm-body { padding: 16px; }
+    .smm-prod-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .smm-prod { background: var(--bg3); border-radius: 6px; overflow: hidden; border: 1px solid var(--border); }
+    .smm-prod-img { height: 80px; background: linear-gradient(135deg, var(--bg4), var(--bg3)); display: flex; align-items: center; justify-content: center; font-size: 24px; }
+    .smm-prod-info { padding: 8px; }
+    .smm-prod-name { font-size: 9px; color: var(--text-l); margin-bottom: 3px; }
+    .smm-prod-price { font-size: 10px; font-weight: 700; color: var(--gold); }
+
+    /* ===== SHIPPING ===== */
+    .shipping-section { padding: 100px 0; background: var(--bg2); border-top: 1px solid var(--border); }
+    .ship-header { text-align: center; margin-bottom: 56px; }
+    .ship-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 40px; }
+    .ship-card { background: var(--bg3); border: 1px solid var(--border); border-radius: var(--r); padding: 24px 20px; text-align: center; transition: all var(--tr); }
+    .ship-card:hover { border-color: var(--border-g); transform: translateY(-4px); box-shadow: var(--shadow-g); }
+    .ship-logo { width: 64px; height: 36px; border-radius: 6px; display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 800; margin: 0 auto 16px; color: #fff; }
+    .ship-name { font-size: 14px; font-weight: 700; color: var(--text); margin-bottom: 6px; }
+    .ship-service { font-size: 11px; color: var(--text-m); margin-bottom: 8px; }
+    .ship-eta { font-size: 11px; font-weight: 600; color: var(--gold); background: rgba(201,168,76,.1); border: 1px solid var(--border-g); padding: 4px 12px; border-radius: 20px; display: inline-block; }
+    .ship-note { background: var(--bg3); border: 1px solid var(--border-g); border-radius: var(--r); padding: 24px 32px; display: flex; align-items: center; gap: 20px; }
+    .ship-note-icon { font-size: 32px; flex-shrink: 0; }
+    .ship-note-text h4 { font-size: 15px; font-weight: 700; color: var(--gold-l); margin-bottom: 4px; }
+    .ship-note-text p { font-size: 13px; color: var(--text-m); line-height: 1.7; }
+
+    /* ===== TESTIMONIALS ===== */
+    .testi-section { padding: 100px 0; }
+    .testi-header { text-align: center; margin-bottom: 56px; }
+    .testi-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-bottom: 48px; }
+    .testi-card { background: var(--bg3); border: 1px solid var(--border); border-radius: var(--r); padding: 32px; position: relative; transition: all var(--tr); overflow: hidden; }
+    .testi-card::before { content: '"'; position: absolute; top: 10px; right: 20px; font-family: 'Cormorant Garamond', serif; font-size: 100px; color: rgba(201,168,76,.08); line-height: 1; }
+    .testi-card:hover { border-color: var(--border-g); transform: translateY(-4px); box-shadow: var(--shadow-g); }
+    .tc-stars { color: var(--gold); font-size: 16px; letter-spacing: 2px; margin-bottom: 16px; }
+    .tc-text { font-family: 'Cormorant Garamond', serif; font-size: 16px; font-style: italic; color: var(--text-l); line-height: 1.8; margin-bottom: 24px; }
+    .tc-user { display: flex; align-items: center; gap: 14px; }
+    .tc-av { width: 44px; height: 44px; border-radius: 50%; background: var(--gold-g); display: flex; align-items: center; justify-content: center; font-weight: 800; color: #000; font-size: 16px; flex-shrink: 0; }
+    .tc-info b { display: block; font-size: 14px; color: var(--text); }
+    .tc-info span { font-size: 11px; color: var(--text-m); }
+    .tc-verified { display: inline-flex; align-items: center; gap: 4px; font-size: 10px; color: #27ae60; margin-top: 2px; }
+    .testi-featured { grid-column: span 2; background: linear-gradient(135deg, rgba(201,168,76,.08), rgba(201,168,76,.03)); border-color: var(--border-g); }
+    .tf-quote { font-family: 'Cormorant Garamond', serif; font-size: 20px; font-style: italic; color: var(--text-l); line-height: 1.8; margin-bottom: 28px; }
+    .rating-summary { display: flex; align-items: center; gap: 32px; background: var(--bg4); border: 1px solid var(--border-g); border-radius: var(--r); padding: 24px 32px; }
+    .rs-big-num { font-family: 'Cormorant Garamond', serif; font-size: 64px; font-weight: 700; background: var(--gold-g); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; line-height: 1; }
+    .rs-info { flex: 1; }
+    .rs-stars { color: var(--gold); font-size: 24px; letter-spacing: 2px; margin-bottom: 4px; }
+    .rs-count { font-size: 13px; color: var(--text-m); }
+    .rs-bars { flex: 2; display: flex; flex-direction: column; gap: 8px; }
+    .rsb-row { display: flex; align-items: center; gap: 10px; }
+    .rsb-lbl { font-size: 12px; color: var(--text-m); width: 28px; text-align: right; }
+    .rsb-track { flex: 1; height: 6px; background: rgba(255,255,255,.08); border-radius: 3px; overflow: hidden; }
+    .rsb-fill { height: 100%; background: var(--gold-g); border-radius: 3px; }
+    .rsb-num { font-size: 11px; color: var(--text-m); width: 20px; }
+
+    /* ===== CTA ===== */
+    .cta-section { padding: 120px 0; position: relative; overflow: hidden; }
+    .cta-bg { position: absolute; inset: 0; }
+    .cta-bg img { width: 100%; height: 100%; object-fit: cover; }
+    .cta-bg::after { content: ''; position: absolute; inset: 0; background: linear-gradient(135deg, rgba(0,0,0,.93) 0%, rgba(0,0,0,.8) 100%); }
+    .cta-content { position: relative; z-index: 5; text-align: center; max-width: 720px; margin: 0 auto; }
+    .cta-badge { display: inline-block; font-size: 10px; letter-spacing: 4px; text-transform: uppercase; color: var(--gold); border: 1px solid var(--border-g); padding: 7px 22px; border-radius: 2px; margin-bottom: 28px; }
+    .cta-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(36px, 6vw, 72px); font-weight: 700; line-height: 1.1; margin-bottom: 20px; }
+    .cta-desc { font-size: 15px; color: var(--text-l); max-width: 520px; margin: 0 auto 40px; line-height: 1.9; }
+    .cta-btns { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin-bottom: 48px; }
+    .cta-perks { display: flex; gap: 32px; justify-content: center; flex-wrap: wrap; }
+    .cta-perk { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--text-m); }
+    .cta-perk::before { content: '✓'; color: var(--gold); font-weight: 700; }
+
+    /* ===== FOOTER ===== */
+    footer { background: #060606; border-top: 1px solid var(--border); padding: 48px 0 24px; }
+    .footer-inner { display: flex; align-items: center; justify-content: space-between; flex-wrap: gap; margin-bottom: 24px; gap: 24px; flex-wrap: wrap; }
+    .footer-copy { font-size: 12px; color: var(--text-m); text-align: center; border-top: 1px solid var(--border); padding-top: 24px; }
+    .footer-links { display: flex; gap: 24px; }
+    .footer-links a { font-size: 12px; color: var(--text-m); transition: color var(--tr); }
+    .footer-links a:hover { color: var(--gold-l); }
+    .footer-socials { display: flex; gap: 12px; }
+    .ft-soc { width: 36px; height: 36px; border-radius: 8px; border: 1px solid var(--border-g); display: flex; align-items: center; justify-content: center; color: var(--text-m); font-size: 14px; transition: all var(--tr); }
+    .ft-soc:hover { border-color: var(--gold); color: var(--gold); }
+
+    /* ===== FLOATING WA ===== */
+    .float-wa { position: fixed; bottom: 28px; right: 28px; z-index: 999; display: flex; align-items: center; gap: 10px; background: #25d366; color: #fff; padding: 14px 22px; border-radius: 50px; box-shadow: 0 8px 32px rgba(37,211,102,.4); transition: all var(--tr); font-size: 13px; font-weight: 700; }
+    .float-wa:hover { transform: translateY(-3px); box-shadow: 0 12px 48px rgba(37,211,102,.5); }
+    .float-wa svg { flex-shrink: 0; }
+
+    /* ===== RESPONSIVE ===== */
+    @media(max-width:1024px) {
+      .gallery-grid { grid-template-columns: repeat(2,1fr); }
+      .gallery-card-featured { grid-column: span 1; grid-row: span 1; }
+      .gallery-card-featured .gc-img { min-height: auto; }
+      .value-grid { grid-template-columns: repeat(2,1fr); }
+      .ship-grid { grid-template-columns: repeat(2,1fr); }
+      .testi-grid { grid-template-columns: 1fr; }
+      .testi-featured { grid-column: span 1; }
+    }
+    @media(max-width:768px) {
+      .pd-grid, .ben-grid, .store-main-card { grid-template-columns: 1fr; gap: 40px; }
+      .pd-float-badge { display: none; }
+      .nav-links, .nav-cta { display: none; }
+      .hamburger { display: flex; }
+      .hero-content { padding-top: 140px; }
+      .hero-stats { gap: 24px; }
+      .gallery-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+      .ship-grid { grid-template-columns: repeat(2,1fr); }
+      .testi-grid { grid-template-columns: 1fr; }
+      .rating-summary { flex-direction: column; gap: 20px; }
+      .rs-bars { width: 100%; }
+      .footer-inner { flex-direction: column; align-items: flex-start; }
+      .store-main-card { padding: 32px 24px; }
+      .value-grid { grid-template-columns: 1fr; }
+    }
+    @media(max-width:480px) {
+      .gallery-grid { grid-template-columns: 1fr; }
+      .ship-grid { grid-template-columns: 1fr; }
+      .hero-btns, .cta-btns { flex-direction: column; align-items: center; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header id="navbar">
+  <div class="nav-inner">
+    <div class="nav-logo">
+      <div class="logo-circle">TC</div>
+      <div class="logo-text">
+        <span class="logo-main">TOBIEE</span>
+        <span class="logo-sub">Collection</span>
+      </div>
+    </div>
+    <nav class="nav-links">
+      <a href="#produk">Produk</a>
+      <a href="#manfaat">Keunggulan</a>
+      <a href="#pengiriman">Pengiriman</a>
+      <a href="#testimoni">Testimoni</a>
+    </nav>
+    <a href="http://www.tobieecollection.com" target="_blank" class="nav-cta">Beli Sekarang</a>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg">
+    <img src="hero_banner.jpg" alt="Tobiee Collection" onerror="this.style.display='none'"/>
+  </div>
+  <div class="particles">
+    <div class="p"></div><div class="p"></div><div class="p"></div>
+    <div class="p"></div><div class="p"></div><div class="p"></div>
+  </div>
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-badge">Premium Muslim Wear</div>
+      <h1 class="hero-title">
+        <span class="t1">TOBIEE</span>
+        <span class="t2">COLLECTION</span>
+      </h1>
+      <p class="hero-tagline">Keanggunan & Kesucian dalam Setiap Serat</p>
+      <p class="hero-desc">
+        Gamis premium sulaman emas mewah untuk muslimah Indonesia. Didesain dengan bahan berkualitas tinggi, nyaman dipakai seharian, dan tampil elegan di setiap kesempatan.
+      </p>
+      <div class="hero-btns">
+        <a href="http://www.tobieecollection.com" target="_blank" class="btn-gold">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          Belanja Sekarang
+        </a>
+        <a href="#produk" class="btn-outline">Lihat Koleksi ↓</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hstat">
+          <div class="hstat-num">1500+</div>
+          <div class="hstat-lbl">Pelanggan Puas</div>
+        </div>
+        <div class="hstat">
+          <div class="hstat-num">4.9★</div>
+          <div class="hstat-lbl">Rating Rata-rata</div>
+        </div>
+        <div class="hstat">
+          <div class="hstat-num">50+</div>
+          <div class="hstat-lbl">Koleksi Tersedia</div>
+        </div>
+        <div class="hstat">
+          <div class="hstat-num">3+</div>
+          <div class="hstat-lbl">Tahun Pengalaman</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-ind">
+    <span>SCROLL</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee">
+  <div class="marquee-track">
+    <span>✦ TOBIEE COLLECTION</span><span>✦ PREMIUM MUSLIM WEAR</span>
+    <span>✦ SULAMAN EMAS MEWAH</span><span>✦ GRATIS ONGKIR</span>
+    <span>✦ COD TERSEDIA</span><span>✦ BAHAN PREMIUM</span>
+    <span>✦ TOBIEE COLLECTION</span><span>✦ PREMIUM MUSLIM WEAR</span>
+    <span>✦ SULAMAN EMAS MEWAH</span><span>✦ GRATIS ONGKIR</span>
+    <span>✦ COD TERSEDIA</span><span>✦ BAHAN PREMIUM</span>
+  </div>
+</div>
+
+<!-- PRODUCT DESCRIPTION -->
+<section class="prod-desc-section" id="produk">
+  <div class="container">
+    <div class="pd-grid">
+      <!-- Images -->
+      <div class="pd-imgs fade-up">
+        <div class="pd-main-img">
+          <img id="main-pd-img" src="product_navy.jpg" alt="Gamis Navy Royal" onerror="this.style.background='linear-gradient(135deg,#1a1a1a,#2a2a2a)'"/>
+          <div class="pd-badge-float">✦ BEST SELLER</div>
+        </div>
+        <div class="pd-thumbs-row" id="pd-thumbs">
+          <div class="pd-thumb active" onclick="switchImg('product_navy.jpg',this)"><img src="product_navy.jpg" onerror="this.style.display='none'"/></div>
+          <div class="pd-thumb" onclick="switchImg('product_green.jpg',this)"><img src="product_green.jpg" onerror="this.style.display='none'"/></div>
+          <div class="pd-thumb" onclick="switchImg('product_red.jpg',this)"><img src="product_red.jpg" onerror="this.style.display='none'"/></div>
+          <div class="pd-thumb" onclick="switchImg('product_purple.jpg',this)"><img src="product_purple.jpg" onerror="this.style.display='none'"/></div>
+          <div class="pd-thumb" onclick="switchImg('product_cream.jpg',this)"><img src="product_cream.jpg" onerror="this.style.display='none'"/></div>
+        </div>
+        <div class="pd-float-badge">
+          <div class="rating">4.9</div>
+          <div class="stars">★★★★★</div>
+          <div class="rev">1.500+ ulasan</div>
+        </div>
+      </div>
+      <!-- Info -->
+      <div class="pd-info fade-up">
+        <div class="pd-tag">✦ Koleksi Terfavorit</div>
+        <h2 class="pd-title">Gamis Premium Sulaman Emas Mewah</h2>
+        <p class="pd-subtitle">"Tampil Anggun di Setiap Momen Berharga"</p>
+        <p class="pd-desc-text">
+          Tobiee Collection menghadirkan koleksi gamis premium dengan detail sulaman emas yang dikerjakan oleh pengrajin berpengalaman. Setiap jahitan mencerminkan dedikasi kami untuk memberikan yang terbaik bagi muslimah Indonesia.
+        </p>
+        <div class="pd-features">
+          <div class="pd-feat">
+            <div class="pd-feat-icon">🧵</div>
+            <div class="pd-feat-info">
+              <h4>Bahan Premium Pilihan</h4>
+              <p>Material berkualitas tinggi, adem, tidak panas, dan jatuh sempurna di badan untuk kenyamanan sepanjang hari</p>
+            </div>
+          </div>
+          <div class="pd-feat">
+            <div class="pd-feat-icon">✨</div>
+            <div class="pd-feat-info">
+              <h4>Sulaman Emas Detail</h4>
+              <p>Bordir emas mewah di kerah, dada, dan manset dikerjakan tangan oleh pengrajin berpengalaman</p>
+            </div>
+          </div>
+          <div class="pd-feat">
+            <div class="pd-feat-icon">📐</div>
+            <div class="pd-feat-info">
+              <h4>Tersedia Berbagai Ukuran</h4>
+              <p>S, M, L, XL, hingga XXL — cocok untuk semua bentuk tubuh muslimah</p>
+            </div>
+          </div>
+          <div class="pd-feat">
+            <div class="pd-feat-icon">🎨</div>
+            <div class="pd-feat-info">
+              <h4>Koleksi Warna Pilihan</h4>
+              <p>Navy, Sage Green, Burgundy, Purple, Ivory, Camel, dan masih banyak lagi</p>
+            </div>
+          </div>
+        </div>
+        <div class="pd-price-box">
+          <div class="pd-price-lbl">Harga Mulai Dari</div>
+          <div style="display:flex;align-items:baseline;gap:12px">
+            <div class="pd-price-main">Rp 319.000</div>
+            <span class="pd-price-old">Rp 455.000</span>
+            <span class="pd-disc">30% OFF</span>
+          </div>
+          <div class="pd-price-sub">Harga belum termasuk ongkos kirim • Gratis ongkir min. Rp 300.000</div>
+        </div>
+        <a href="http://www.tobieecollection.com" target="_blank" class="btn-gold" style="width:100%;margin-top:8px">
+          Lihat Semua Koleksi →
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery-section">
+  <div class="container">
+    <div class="gallery-header fade-up">
+      <span class="sec-label">Galeri Koleksi</span>
+      <h2 class="sec-title gold-text">Koleksi Kami</h2>
+      <div class="divider"><span>✦</span></div>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-card gallery-card-featured fade-up">
+        <div class="gc-img"><img src="product_navy.jpg" alt="Gamis Navy Royal" onerror="this.style.background='#1a1a1a'"/></div>
+        <div class="gc-ov">
+          <div class="gc-name">Gamis Navy Royal</div>
+          <div class="gc-price">Rp 485.000</div>
+          <a href="http://www.tobieecollection.com" target="_blank" class="btn-gold" style="padding:10px 24px;font-size:11px;margin-top:8px">Beli Sekarang</a>
+        </div>
+      </div>
+      <div class="gallery-card fade-up">
+        <div class="gc-img"><img src="product_green.jpg" alt="Gamis Sage Green" onerror="this.style.background='#1a1a1a'"/></div>
+        <div class="gc-ov">
+          <div class="gc-name">Gamis Sage Green</div>
+          <div class="gc-price">Rp 465.000</div>
+        </div>
+      </div>
+      <div class="gallery-card fade-up">
+        <div class="gc-img"><img src="product_red.jpg" alt="Gamis Burgundy" onerror="this.style.background='#1a1a1a'"/></div>
+        <div class="gc-ov">
+          <div class="gc-name">Gamis Burgundy</div>
+          <div class="gc-price">Rp 475.000</div>
+        </div>
+      </div>
+      <div class="gallery-card fade-up">
+        <div class="gc-img"><img src="product_purple.jpg" alt="Gamis Royal Purple" onerror="this.style.background='#1a1a1a'"/></div>
+        <div class="gc-ov">
+          <div class="gc-name">Gamis Royal Purple</div>
+          <div class="gc-price">Rp 346.500</div>
+        </div>
+      </div>
+      <div class="gallery-card fade-up">
+        <div class="gc-img"><img src="product_cream.jpg" alt="Gamis Ivory Set" onerror="this.style.background='#1a1a1a'"/></div>
+        <div class="gc-ov">
+          <div class="gc-name">Gamis Ivory Set</div>
+          <div class="gc-price">Rp 525.000</div>
+        </div>
+      </div>
+      <div class="gallery-card fade-up">
+        <div class="gc-img"><img src="product_khaki.jpg" alt="Gamis Camel Gold" onerror="this.style.background='#1a1a1a'"/></div>
+        <div class="gc-ov">
+          <div class="gc-name">Gamis Camel Gold</div>
+          <div class="gc-price">Rp 319.000</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VALUE / USP -->
+<section class="value-section">
+  <div class="container">
+    <div class="value-header fade-up">
+      <span class="sec-label">Nilai Kami</span>
+      <h2 class="sec-title">Mengapa <span class="gold-text">Tobiee Collection?</span></h2>
+      <div class="divider"><span>✦</span></div>
+      <p style="color:var(--text-m);font-size:14px;max-width:560px;margin:0 auto">Kami hadir bukan sekadar menjual baju, tapi menghadirkan pengalaman berbusana yang bermakna untuk muslimah Indonesia</p>
+    </div>
+    <div class="value-grid">
+      <div class="value-card fade-up">
+        <div class="vc-num">01</div>
+        <span class="vc-icon">👑</span>
+        <h3 class="vc-title">Kualitas Premium</h3>
+        <p class="vc-desc">Setiap produk melewati quality control ketat. Bahan pilihan terbaik, jahitan rapi, dan sulaman emas yang presisi memastikan Anda mendapat yang terbaik.</p>
+      </div>
+      <div class="value-card fade-up">
+        <div class="vc-num">02</div>
+        <span class="vc-icon">💎</span>
+        <h3 class="vc-title">Desain Eksklusif</h3>
+        <p class="vc-desc">Koleksi kami dirancang oleh desainer berpengalaman dengan inspirasi dari keindahan budaya Islam dan tren fashion muslimah modern global.</p>
+      </div>
+      <div class="value-card fade-up">
+        <div class="vc-num">03</div>
+        <span class="vc-icon">🛡️</span>
+        <h3 class="vc-title">Garansi Kepuasan</h3>
+        <p class="vc-desc">Tidak puas dengan produk yang diterima? Kami siap membantu. Kepuasan pelanggan adalah prioritas utama yang tidak pernah kami kompromikan.</p>
+      </div>
+      <div class="value-card fade-up">
+        <div class="vc-num">04</div>
+        <span class="vc-icon">🚀</span>
+        <h3 class="vc-title">Pengiriman Cepat</h3>
+        <p class="vc-desc">Pesanan diproses dalam 1×24 jam. Bekerja sama dengan kurir terpercaya JNE, J&T, SiCepat untuk memastikan paket tiba tepat waktu dan aman.</p>
+      </div>
+      <div class="value-card fade-up">
+        <div class="vc-num">05</div>
+        <span class="vc-icon">💬</span>
+        <h3 class="vc-title">CS Responsif</h3>
+        <p class="vc-desc">Tim customer service kami siap melayani Anda Senin–Sabtu, 08.00–21.00 WIB via WhatsApp. Pertanyaan dijawab cepat dan ramah.</p>
+      </div>
+      <div class="value-card fade-up">
+        <div class="vc-num">06</div>
+        <span class="vc-icon">🎁</span>
+        <h3 class="vc-title">Packaging Mewah</h3>
+        <p class="vc-desc">Dikemas dengan cantik menggunakan box premium bertuliskan Tobiee Collection. Cocok sebagai hadiah istimewa untuk orang tersayang.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BENEFITS -->
+<section class="benefits-section" id="manfaat">
+  <div class="container">
+    <div class="ben-grid">
+      <div class="ben-img fade-up">
+        <img src="about_banner.jpg" alt="Manfaat Gamis Tobiee" onerror="this.style.background='linear-gradient(135deg,#1a1a1a,#2a2a2a)'"/>
+        <div class="ben-img-badge">
+          <div class="bib-label">✦ Dibuat dengan cinta</div>
+          <div class="bib-text">Sulaman Emas Artisan</div>
+        </div>
+      </div>
+      <div class="ben-content fade-up">
+        <span class="sec-label">Manfaat & Keunggulan</span>
+        <h2 class="sec-title">Rasakan Perbedaan <span class="gold-text">Kualitas Sesungguhnya</span></h2>
+        <p class="sub">Setiap detail dalam koleksi Tobiee Collection dirancang untuk memberikan manfaat nyata bagi muslimah yang memakainya.</p>
+        <div class="ben-list">
+          <div class="ben-item">
+            <div class="ben-icon">🌬️</div>
+            <div class="ben-info">
+              <h4>Adem & Breathable</h4>
+              <p>Bahan premium anti-panas yang memungkinkan sirkulasi udara optimal. Nyaman dipakai seharian penuh tanpa gerah, bahkan di cuaca tropis Indonesia.</p>
+            </div>
+          </div>
+          <div class="ben-item">
+            <div class="ben-icon">✨</div>
+            <div class="ben-info">
+              <h4>Tampil Elegan Tanpa Ribet</h4>
+              <p>Desain all-in-one yang sudah sempurna dipadukan. Tinggal pakai langsung cantik — cocok untuk pengajian, pernikahan, acara keluarga, hingga sehari-hari.</p>
+            </div>
+          </div>
+          <div class="ben-item">
+            <div class="ben-icon">🪡</div>
+            <div class="ben-info">
+              <h4>Awet & Tidak Mudah Kusut</h4>
+              <p>Material pilihan tahan lama, tidak mudah melar, dan tahan cuci berkali-kali. Investasi fashion yang benar-benar sepadan dengan harganya.</p>
+            </div>
+          </div>
+          <div class="ben-item">
+            <div class="ben-icon">🤲</div>
+            <div class="ben-info">
+              <h4>Menutup Aurat Sempurna</h4>
+              <p>Dirancang sesuai syariat dengan potongan longgar dan tidak transparan. Tampil syar'i sekaligus tetap stylish dan modern.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STORE / TEMPAT BELI -->
+<section class="store-section" id="beli">
+  <div class="container">
+    <div class="store-header fade-up">
+      <span class="sec-label">Tempat Pembelian</span>
+      <h2 class="sec-title">Dapatkan Koleksi Kami <span class="gold-text">di Sini</span></h2>
+      <div class="divider"><span>✦</span></div>
+    </div>
+    <div class="store-main-card fade-up">
+      <div class="smc-left">
+        <div class="smc-badge">🌐 Toko Online Resmi</div>
+        <h3 class="smc-title">Belanja Langsung di Toko Online Resmi Tobiee Collection</h3>
+        <p class="smc-desc">Dapatkan koleksi terlengkap, harga terbaik, dan promo eksklusif hanya di toko online resmi kami. Transaksi aman, checkout mudah, dan pengiriman ke seluruh Indonesia.</p>
+        <div class="smc-url">
+          <div class="smc-url-icon">🌐</div>
+          <div class="smc-url-text">
+            <div class="smc-url-label">Website Resmi</div>
+            <a href="http://www.tobieecollection.com" target="_blank" class="smc-url-link">www.tobieecollection.com</a>
+          </div>
+        </div>
+        <div class="smc-features">
+          <div class="smc-feat">Pembayaran via Transfer Bank, QRIS & COD</div>
+          <div class="smc-feat">Gratis ongkir untuk pembelian min. Rp 300.000</div>
+          <div class="smc-feat">Flash Sale & diskon kupon eksklusif</div>
+          <div class="smc-feat">Lacak pesanan secara real-time</div>
+          <div class="smc-feat">Return & garansi kualitas produk</div>
+        </div>
+        <div style="display:flex;gap:12px;margin-top:28px;flex-wrap:wrap">
+          <a href="http://www.tobieecollection.com" target="_blank" class="btn-gold">🛍️ Belanja Sekarang</a>
+          <a href="https://wa.me/6285864554590" target="_blank" class="btn-outline">💬 Tanya Admin</a>
+        </div>
+      </div>
+      <div class="smc-visual">
+        <div class="smc-mockup">
+          <div class="smm-bar">
+            <div class="smm-dot" style="background:#e74c3c"></div>
+            <div class="smm-dot" style="background:#f39c12"></div>
+            <div class="smm-dot" style="background:#27ae60"></div>
+            <div class="smm-url-bar">🔒 www.tobieecollection.com</div>
+          </div>
+          <div class="smm-content">
+            <div class="smm-header">
+              <div class="smh-logo">TC</div>
+              <div style="font-size:12px;font-weight:700;color:#000">TOBIEE COLLECTION</div>
+            </div>
+            <div class="smm-body">
+              <div style="font-size:10px;color:var(--text-m);margin-bottom:10px">⚡ Flash Sale • Promo Hari Ini</div>
+              <div class="smm-prod-grid">
+                <div class="smm-prod">
+                  <div class="smm-prod-img">👗</div>
+                  <div class="smm-prod-info"><div class="smm-prod-name">Gamis Navy Royal</div><div class="smm-prod-price">Rp 485.000</div></div>
+                </div>
+                <div class="smm-prod">
+                  <div class="smm-prod-img">✨</div>
+                  <div class="smm-prod-info"><div class="smm-prod-name">Gamis Ivory Set</div><div class="smm-prod-price">Rp 525.000</div></div>
+                </div>
+                <div class="smm-prod">
+                  <div class="smm-prod-img">🌿</div>
+                  <div class="smm-prod-info"><div class="smm-prod-name">Gamis Sage Green</div><div class="smm-prod-price">Rp 465.000</div></div>
+                </div>
+                <div class="smm-prod">
+                  <div class="smm-prod-img">💜</div>
+                  <div class="smm-prod-info"><div class="smm-prod-name">Gamis Purple</div><div class="smm-prod-price">Rp 346.500</div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SHIPPING -->
+<section class="shipping-section" id="pengiriman">
+  <div class="container">
+    <div class="ship-header fade-up">
+      <span class="sec-label">Pengiriman</span>
+      <h2 class="sec-title">Kami Kirim ke <span class="gold-text">Seluruh Indonesia</span></h2>
+      <div class="divider"><span>✦</span></div>
+      <p style="color:var(--text-m);font-size:14px;max-width:520px;margin:0 auto">Bekerja sama dengan kurir terpercaya untuk memastikan paket Anda tiba tepat waktu dan dalam kondisi sempurna</p>
+    </div>
+    <div class="ship-grid">
+      <div class="ship-card fade-up">
+        <div class="ship-logo" style="background:#cc0000">JNE</div>
+        <div class="ship-name">JNE</div>
+        <div class="ship-service">REG / YES / OKE</div>
+        <div class="ship-eta">1–7 Hari</div>
+      </div>
+      <div class="ship-card fade-up">
+        <div class="ship-logo" style="background:#e74c3c">J&T</div>
+        <div class="ship-name">J&T Express</div>
+        <div class="ship-service">Regular</div>
+        <div class="ship-eta">1–3 Hari</div>
+      </div>
+      <div class="ship-card fade-up">
+        <div class="ship-logo" style="background:#f39c12">SCP</div>
+        <div class="ship-name">SiCepat</div>
+        <div class="ship-service">BEST</div>
+        <div class="ship-eta">1–3 Hari</div>
+      </div>
+      <div class="ship-card fade-up">
+        <div class="ship-logo" style="background:#2ecc71">AJA</div>
+        <div class="ship-name">AnterAja</div>
+        <div class="ship-service">Regular</div>
+        <div class="ship-eta">2–5 Hari</div>
+      </div>
+      <div class="ship-card fade-up">
+        <div class="ship-logo" style="background:#c0392b">POS</div>
+        <div class="ship-name">Pos Indonesia</div>
+        <div class="ship-service">Paket Pos</div>
+        <div class="ship-eta">3–7 Hari</div>
+      </div>
+      <div class="ship-card fade-up">
+        <div class="ship-logo" style="background:#00aa13">GO</div>
+        <div class="ship-name">GoSend</div>
+        <div class="ship-service">Same Day</div>
+        <div class="ship-eta">Hari Ini</div>
+      </div>
+      <div class="ship-card fade-up">
+        <div class="ship-logo" style="background:#3498db">COD</div>
+        <div class="ship-name">Bayar di Tempat</div>
+        <div class="ship-service">Cash on Delivery</div>
+        <div class="ship-eta">COD Tersedia</div>
+      </div>
+      <div class="ship-card fade-up">
+        <div class="ship-logo" style="background:var(--gold-d)">FREE</div>
+        <div class="ship-name">Gratis Ongkir</div>
+        <div class="ship-service">Min. Rp 300.000</div>
+        <div class="ship-eta">Kode: GRATISONGKIR</div>
+      </div>
+    </div>
+    <div class="ship-note fade-up">
+      <div class="ship-note-icon">📦</div>
+      <div class="ship-note-text">
+        <h4>Packaging Aman & Premium</h4>
+        <p>Setiap pesanan dikemas dengan box premium Tobiee Collection, bubble wrap pelindung, dan waterproof bag. Produk dijamin tiba dalam kondisi sempurna tanpa kusut atau rusak.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testi-section" id="testimoni">
+  <div class="container">
+    <div class="testi-header fade-up">
+      <span class="sec-label">Testimoni Pelanggan</span>
+      <h2 class="sec-title">Apa Kata <span class="gold-text">Pelanggan Kami</span></h2>
+      <div class="divider"><span>✦</span></div>
+    </div>
+    <div class="testi-grid">
+      <!-- Featured -->
+      <div class="testi-card testi-featured fade-up">
+        <div class="tc-stars">★★★★★</div>
+        <p class="tf-quote">"Saya sudah beli gamis dari Tobiee Collection sebanyak 5 kali dan selalu puas! Kualitasnya konsisten premium, sulaman emasnya sangat detail dan tidak mudah lepas meski sering dicuci. Yang paling suka adalah bahannya yang adem dan tidak panas sama sekali meski dipakai seharian. Sudah merekomendasikan ke semua teman-teman arisan. Penjual juga sangat responsif dan ramah. Benar-benar toko gamis terbaik!"</p>
+        <div class="tc-user">
+          <div class="tc-av">S</div>
+          <div class="tc-info">
+            <b>Siti Nurhaliza</b>
+            <span>Jakarta Selatan</span>
+            <div class="tc-verified">✓ Verified Buyer • Pembelian ke-5</div>
+          </div>
+        </div>
+      </div>
+      <!-- Regular -->
+      <div class="testi-card fade-up">
+        <div class="tc-stars">★★★★★</div>
+        <p class="tc-text">"Gamis Sage Green-nya cantik banget! Warnanya persis seperti di foto, bahkan lebih cantik aslinya. Bahan sangat adem dan jatuh sempurna. Banyak yang nanya beli dimana waktu dipakai ke kondangan!"</p>
+        <div class="tc-user">
+          <div class="tc-av">F</div>
+          <div class="tc-info">
+            <b>Fatimah Azzahra</b>
+            <span>Bandung</span>
+            <div class="tc-verified">✓ Verified Buyer</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card fade-up">
+        <div class="tc-stars">★★★★★</div>
+        <p class="tc-text">"Packaging-nya mewah banget, berasa beli barang branded! Gamisnya juga sangat cantik, sulaman emasnya halus dan tidak mencolok tapi tetap terlihat elegan. Worth every penny!"</p>
+        <div class="tc-user">
+          <div class="tc-av">A</div>
+          <div class="tc-info">
+            <b>Aisyah Putri</b>
+            <span>Surabaya</span>
+            <div class="tc-verified">✓ Verified Buyer</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card fade-up">
+        <div class="tc-stars">★★★★★</div>
+        <p class="tc-text">"Respon CS sangat cepat dan ramah. Tanya-tanya dulu sebelum beli, dijawab dengan sabar dan detail. Produk tiba 2 hari setelah pemesanan, kondisi perfect. Highly recommended!"</p>
+        <div class="tc-user">
+          <div class="tc-av">R</div>
+          <div class="tc-info">
+            <b>Rahma Dewi</b>
+            <span>Medan</span>
+            <div class="tc-verified">✓ Verified Buyer</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card fade-up">
+        <div class="tc-stars">★★★★★</div>
+        <p class="tc-text">"Beli untuk ibu saya, beliau sangat senang! Gamisnya anggun dan berkelas. Ukurannya pas sesuai panduan ukuran yang diberikan. Pasti akan beli lagi untuk lebaran nanti!"</p>
+        <div class="tc-user">
+          <div class="tc-av">N</div>
+          <div class="tc-info">
+            <b>Nurul Hidayah</b>
+            <span>Yogyakarta</span>
+            <div class="tc-verified">✓ Verified Buyer</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Rating Summary -->
+    <div class="rating-summary fade-up">
+      <div class="rs-big-num">4.9</div>
+      <div class="rs-info">
+        <div class="rs-stars">★★★★★</div>
+        <div class="rs-count">dari 1.500+ ulasan</div>
+      </div>
+      <div class="rs-bars">
+        <div class="rsb-row"><span class="rsb-lbl">5★</span><div class="rsb-track"><div class="rsb-fill" style="width:88%"></div></div><span class="rsb-num">88%</span></div>
+        <div class="rsb-row"><span class="rsb-lbl">4★</span><div class="rsb-track"><div class="rsb-fill" style="width:9%"></div></div><span class="rsb-num">9%</span></div>
+        <div class="rsb-row"><span class="rsb-lbl">3★</span><div class="rsb-track"><div class="rsb-fill" style="width:2%"></div></div><span class="rsb-num">2%</span></div>
+        <div class="rsb-row"><span class="rsb-lbl">2★</span><div class="rsb-track"><div class="rsb-fill" style="width:1%"></div></div><span class="rsb-num">1%</span></div>
+        <div class="rsb-row"><span class="rsb-lbl">1★</span><div class="rsb-track"><div class="rsb-fill" style="width:0%"></div></div><span class="rsb-num">0%</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="cta-bg">
+    <img src="hero_banner.jpg" alt="" onerror="this.style.display='none'"/>
+  </div>
+  <div class="container">
+    <div class="cta-content fade-up">
+      <div class="cta-badge">✦ Penawaran Terbatas ✦</div>
+      <h2 class="cta-title">
+        Tampil <span class="gold-text">Anggun & Elegan</span><br/>Mulai Hari Ini
+      </h2>
+      <p class="cta-desc">
+        Jangan lewatkan koleksi premium Tobiee Collection. Dapatkan diskon eksklusif dan gratis ongkir untuk pembelian pertama Anda!
+      </p>
+      <div class="cta-btns">
+        <a href="http://www.tobieecollection.com" target="_blank" class="btn-gold" style="font-size:14px;padding:18px 48px">
+          🛍️ Belanja Sekarang di tobieecollection.com
+        </a>
+        <a href="https://wa.me/6285864554590?text=Halo%20Tobiee%20Collection,%20saya%20ingin%20tanya%20tentang%20koleksi%20gamis" target="_blank" class="btn-outline" style="font-size:13px">
+          💬 Chat via WhatsApp
+        </a>
+      </div>
+      <div class="cta-perks">
+        <span class="cta-perk">Bahan Premium Pilihan</span>
+        <span class="cta-perk">Gratis Ongkir Min. Rp 300rb</span>
+        <span class="cta-perk">COD Tersedia</span>
+        <span class="cta-perk">Garansi Kualitas</span>
+        <span class="cta-perk">Pengiriman Cepat</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div class="nav-logo">
+        <div class="logo-circle">TC</div>
+        <div class="logo-text">
+          <span class="logo-main">TOBIEE</span>
+          <span class="logo-sub">Collection · Premium Muslim Wear</span>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="#produk">Produk</a>
+        <a href="#manfaat">Manfaat</a>
+        <a href="#pengiriman">Pengiriman</a>
+        <a href="#testimoni">Testimoni</a>
+        <a href="http://www.tobieecollection.com" target="_blank">Toko Online</a>
+      </div>
+      <div class="footer-socials">
+        <a href="https://wa.me/6285864554590" target="_blank" class="ft-soc" title="WhatsApp">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        </a>
+        <a href="https://instagram.com/TobieeCollection" target="_blank" class="ft-soc" title="Instagram">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer-copy">
+      © 2024 Tobiee Collection · Premium Muslim Wear · All Rights Reserved ·
+      <a href="http://www.tobieecollection.com" target="_blank" style="color:var(--gold-l)">www.tobieecollection.com</a>
+    </div>
+  </div>
+</footer>
+
+<!-- FLOATING WA -->
+<a href="https://wa.me/6285864554590?text=Halo%20Tobiee%20Collection,%20saya%20ingin%20bertanya%20tentang%20koleksi%20gamis" target="_blank" class="float-wa">
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  Chat Sekarang
+</a>
+
+<script>
+  // Navbar scroll
+  window.addEventListener('scroll', () => {
+    document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 60);
+  });
+
+  // Smooth scroll for nav links
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      const target = document.querySelector(a.getAttribute('href'));
+      if (target) { e.preventDefault(); target.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+    });
+  });
+
+  // Product image switcher
+  function switchImg(src, el) {
+    document.getElementById('main-pd-img').src = src;
+    document.querySelectorAll('.pd-thumb').forEach(t => t.classList.remove('active'));
+    el.classList.add('active');
+  }
+
+  // Scroll animations
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach((e, i) => {
+      if (e.isIntersecting) {
+        setTimeout(() => e.target.classList.add('vis'), i * 100);
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+  // Animated counters in hero
+  document.querySelectorAll('.hstat-num').forEach(el => {
+    const text = el.textContent;
+    const num = parseFloat(text.replace(/[^0-9.]/g, ''));
+    const suffix = text.replace(/[0-9.]/g, '');
+    if (!num) return;
+    const dur = 2000, start = performance.now();
+    const tick = now => {
+      const p = Math.min((now - start) / dur, 1);
+      const v = 1 - Math.pow(1 - p, 3);
+      el.textContent = (num < 10 ? (v * num).toFixed(1) : Math.floor(v * num)) + suffix;
+      if (p < 1) requestAnimationFrame(tick);
+    };
+    setTimeout(() => requestAnimationFrame(tick), 2600);
+  });
+
+  console.log('%c✦ TOBIEE COLLECTION LANDING PAGE ✦', 'color:#c9a84c;font-size:18px;font-weight:bold');
+</script>
+</body>
+</html>
